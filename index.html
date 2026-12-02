@@ -1163,63 +1163,23 @@
                             </div>
                         </div>
 
-                        <div data-report-group="products" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-emerald-500" onclick="selectReportType('salesOrderTree')">
+                        <div data-report-group="products" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-emerald-500" onclick="selectReportType('salesOrderOverview')">
                             <div class="p-4">
                                 <div class="flex items-center gap-3 mb-2">
                                     <i class="fa-solid fa-sitemap text-2xl text-emerald-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="soFamilyTree">Sales Order Family Tree</h3>
+                                    <h3 class="font-bold text-lg" data-i18n="soOverviewReport">Sales Order Overview</h3>
                                 </div>
-                                <p class="text-sm text-gray-500" data-i18n="soFamilyTreeDesc">Hierarchical tree for each Sales Order with its Work Orders, status and delay alerts</p>
+                                <p class="text-sm text-gray-500" data-i18n="soOverviewDesc">Family tree and stage summary for sales orders</p>
                             </div>
                         </div>
 
-                        <div data-report-group="products" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-teal-500" onclick="selectReportType('projectStageSummary')">
-                            <div class="p-4">
-                                <div class="flex items-center gap-3 mb-2">
-                                    <i class="fa-solid fa-layer-group text-2xl text-teal-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="stageSummaryReport">Project Stage Summary</h3>
-                                </div>
-                                <p class="text-sm text-gray-500" data-i18n="stageSummaryDesc">Completed vs in-progress per manufacturing stage, with totals</p>
-                            </div>
-                        </div>
-
-                        <div data-report-group="products" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-amber-500" onclick="selectReportType('minimumStoppage')">
-                            <div class="p-4">
-                                <div class="flex items-center gap-3 mb-2">
-                                    <i class="fa-solid fa-circle-stop text-2xl text-amber-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="minStoppageReport">WIP After Minimum</h3>
-                                </div>
-                                <p class="text-sm text-gray-500" data-i18n="minStoppageDesc">Items that completed Minimum and are still WIP in later stages</p>
-                            </div>
-                        </div>
-
-                        <div data-report-group="products" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-blue-500" onclick="selectReportType('itemsStatus')">
+                        <div data-report-group="products" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-blue-500" onclick="selectReportType('itemStatusHub')">
                             <div class="p-4">
                                 <div class="flex items-center gap-3 mb-2">
                                     <i class="fa-solid fa-clipboard-list text-2xl text-blue-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="itemsStatusReport">Items Status Report</h3>
+                                    <h3 class="font-bold text-lg" data-i18n="itemHubReport">Work Order / Item Status</h3>
                                 </div>
-                                <p class="text-sm text-gray-500" data-i18n="itemsStatusDesc">Detailed status of items in a selected work order</p>
-                            </div>
-                        </div>
-
-                        <div data-report-group="products" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-orange-500" onclick="selectReportType('operationStatus')">
-                            <div class="p-4">
-                                <div class="flex items-center gap-3 mb-2">
-                                    <i class="fa-solid fa-microchip text-2xl text-orange-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="operationStatusReport">Operation Status Report</h3>
-                                </div>
-                                <p class="text-sm text-gray-500" data-i18n="operationStatusDesc">Status of specific operations across work orders</p>
-                            </div>
-                        </div>
-
-                        <div data-report-group="products" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-pink-500" onclick="selectReportType('detailedItem')">
-                            <div class="p-4">
-                                <div class="flex items-center gap-3 mb-2">
-                                    <i class="fa-solid fa-rectangle-list text-2xl text-pink-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="detailedItemReport">Detailed Item Report</h3>
-                                </div>
-                                <p class="text-sm text-gray-500" data-i18n="detailedProduction">Production history for a specific item</p>
+                                <p class="text-sm text-gray-500" data-i18n="itemHubDesc">Work order status, operation status, WIP after Minimum, shortage and detailed item</p>
                             </div>
                         </div>
 
@@ -1233,53 +1193,23 @@
                             </div>
                         </div>
 
-                        <div data-report-group="performance" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-red-500" onclick="selectReportType('shortage')">
+                        <div data-report-group="performance" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-indigo-500" onclick="selectReportType('machinePerformance')">
+                            <div class="p-4">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <i class="fa-solid fa-gauge-high text-2xl text-indigo-600"></i>
+                                    <h3 class="font-bold text-lg" data-i18n="machinePerfReport">Machine Performance</h3>
+                                </div>
+                                <p class="text-sm text-gray-500" data-i18n="machinePerfDesc">OEE and TEEP per machine</p>
+                            </div>
+                        </div>
+
+                        <div data-report-group="performance" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-red-500" onclick="selectReportType('losses')">
                             <div class="p-4">
                                 <div class="flex items-center gap-3 mb-2">
                                     <i class="fa-solid fa-triangle-exclamation text-2xl text-red-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="shortageReport">Shortage Report</h3>
+                                    <h3 class="font-bold text-lg" data-i18n="lossesReport">Losses</h3>
                                 </div>
-                                <p class="text-sm text-gray-500" data-i18n="shortageDesc">Items with remaining quantity > 0</p>
-                            </div>
-                        </div>
-
-                        <div data-report-group="performance" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-yellow-500" onclick="selectReportType('downtime')">
-                            <div class="p-4">
-                                <div class="flex items-center gap-3 mb-2">
-                                    <i class="fa-solid fa-stopwatch text-2xl text-yellow-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="downtimeReport">Downtime Report</h3>
-                                </div>
-                                <p class="text-sm text-gray-500" data-i18n="downtimeReportDesc">Downtime analysis by date and type</p>
-                            </div>
-                        </div>
-
-                        <div data-report-group="performance" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-rose-500" onclick="selectReportType('ncrReport')">
-                            <div class="p-4">
-                                <div class="flex items-center gap-3 mb-2">
-                                    <i class="fa-solid fa-clipboard-list text-2xl text-rose-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="ncrReport">NCR Report</h3>
-                                </div>
-                                <p class="text-sm text-gray-500" data-i18n="ncrReportDesc">Non-conformance records by date/machine/type</p>
-                            </div>
-                        </div>
-
-                        <div data-report-group="performance" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-indigo-500" onclick="selectReportType('oeeReport')">
-                            <div class="p-4">
-                                <div class="flex items-center gap-3 mb-2">
-                                    <i class="fa-solid fa-chart-line text-2xl text-indigo-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="oeeReport">OEE Report</h3>
-                                </div>
-                                <p class="text-sm text-gray-500" data-i18n="oeeReportDesc">Overall Equipment Effectiveness over period</p>
-                            </div>
-                        </div>
-
-                        <div data-report-group="performance" class="hidden card cursor-pointer hover:shadow-lg transition transform hover:-translate-y-1 ring-2 ring-cyan-500" onclick="selectReportType('teepReport')">
-                            <div class="p-4">
-                                <div class="flex items-center gap-3 mb-2">
-                                    <i class="fa-solid fa-chart-simple text-2xl text-cyan-600"></i>
-                                    <h3 class="font-bold text-lg" data-i18n="teepReport">TEEP Report</h3>
-                                </div>
-                                <p class="text-sm text-gray-500" data-i18n="teepReportDesc">Total Effective Equipment Performance</p>
+                                <p class="text-sm text-gray-500" data-i18n="lossesDesc">Downtime and NCR (non-conformance) reports</p>
                             </div>
                         </div>
 

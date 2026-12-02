@@ -998,9 +998,9 @@ const translations = {
         productionRecords: "Production Records ", piecesProduced: "Pieces Produced ",
         searchProduction: "Search production records... ", noProductionRecords: "No production records. ",
         showingLatestRecords: "Showing latest 10 production records. ", productionRecordDetails: "Production Record Details ",
-        searchItem: "Search item... ", itemsStatusReport: "Items Status Report ",
+        searchItem: "Search item... ", itemsStatusReport: "Work Order Status ",
         detailedStatus: "Get detailed status of items ", selectWorkOrder: "Select Work Order ",
-        generateItemsStatus: "Generate Items Status Report ", detailedItemReport: "Detailed Item Report ",
+        generateItemsStatus: "Generate Work Order Status ", detailedItemReport: "Detailed Item Report ",
         detailedProduction: "Production history for a specific item ", generateDetailed: "Generate Detailed Report ",
         dailyProductionReport: "Daily Production Report ", fromDate: "From Date ", toDate: "To Date ", allShifts: "All Shifts ",
         operationPhase: "Operation Phase ", allPhases: "All Phases ", allMachines: "All Machines ",
@@ -1040,7 +1040,7 @@ const translations = {
         confirm: "Confirm ", cancel: "Cancel ", recordDeleted: "Record deleted successfully ",
         modelDeleted: "Model deleted successfully ", workOrderDeleted: "Work order deleted successfully ",
         productionDeleted: "Production record deleted successfully ", downtimeDeleted: "Downtime record deleted successfully ",
-        selectReportType: "Select Report Type ", progressReports: "Progress Reports", productsReports: "Product Reports", performanceReports: "Performance Reports", itemsCurrentStatus: "Items Current Status", itemsCurrentStatusDesc: "Upload an Excel file listing items to see each item's current status (from file)", itemsStatusDesc: "Detailed status of items in a selected work order", backupRestore: "Backup Management ",
+        selectReportType: "Select Report Type ", progressReports: "Progress Reports", productsReports: "Product Reports", performanceReports: "Performance Reports", soOverviewReport: "Sales Order Overview", soOverviewDesc: "Family tree and stage summary for sales orders", itemHubReport: "Work Order / Item Status", itemHubDesc: "Work order status, operation status, WIP after Minimum, shortage and detailed item", machinePerfReport: "Machine Performance", machinePerfDesc: "OEE and TEEP per machine", lossesReport: "Losses", lossesDesc: "Downtime and NCR (non-conformance) reports", itemsCurrentStatus: "Items Current Status", itemsCurrentStatusDesc: "Upload an Excel file listing items to see each item's current status (from file)", itemsStatusDesc: "Detailed status of items in a selected work order", backupRestore: "Backup Management ",
         createBackup: "Create Backup ", saveAllData: "Save all system data to a JSON file ",
         restoreBackup: "Restore Backup ", restoreData: "Restore data from a backup file ",
         downtimeRecording: "Downtime Recording ", downtimeType: "Fault Type ",
@@ -1150,9 +1150,9 @@ const translations = {
         productionRecords: "سجلات الإنتاج ", piecesProduced: "القطع المنتجة ",
         searchProduction: "بحث في سجلات الإنتاج... ", noProductionRecords: "لم يتم العثور على سجلات إنتاج. ",
         showingLatestRecords: "عرض آخر 10 سجلات إنتاج. ", productionRecordDetails: "تفاصيل سجل الإنتاج ",
-        searchItem: "ابحث عن البند... ", itemsStatusReport: "تقرير حالة البنود ",
+        searchItem: "ابحث عن البند... ", itemsStatusReport: "حالة أمر الشغل (Work Order Status) ",
         detailedStatus: "الحصول على حالة مفصلة للبنود ", selectWorkOrder: "اختر أمر العمل ",
-        generateItemsStatus: "إنشاء تقرير حالة البنود ", detailedItemReport: "تقرير مفصل للبند ",
+        generateItemsStatus: "إنشاء حالة أمر الشغل ", detailedItemReport: "تقرير مفصل للبند ",
         detailedProduction: "الحصول على سجل إنتاج مفصل لبند محدد ", generateDetailed: "إنشاء تقرير مفصل ",
         dailyProductionReport: "تقرير الإنتاج اليومي ", fromDate: "من تاريخ ", toDate: "إلى تاريخ ", allShifts: "جميع الورديات ",
         operationPhase: "مرحلة العملية ", allPhases: "جميع المراحل ", allMachines: "جميع الماكينات ",
@@ -1192,7 +1192,7 @@ const translations = {
         confirm: "تأكيد ", cancel: "إلغاء ", recordDeleted: "تم حذف السجل بنجاح ",
         modelDeleted: "تم حذف النموذج بنجاح ", workOrderDeleted: "تم حذف أمر الشغل بنجاح ",
         productionDeleted: "تم حذف سجل الإنتاج بنجاح ", downtimeDeleted: "تم حذف سجل التوقف بنجاح ",
-        selectReportType: "اختر نوع التقرير ", progressReports: "تقارير التقدم", productsReports: "تقارير المنتجات", performanceReports: "تقارير الأداء", itemsCurrentStatus: "الموقف الحالي للبنود", itemsCurrentStatusDesc: "ارفع ملف Excel بقائمة البنود لعرض الموقف الحالي لكل بند (من الملف)", itemsStatusDesc: "الحالة المفصلة لبنود أمر شغل محدد", backupRestore: "إدارة النسخ الاحتياطي ",
+        selectReportType: "اختر نوع التقرير ", progressReports: "تقارير التقدم", productsReports: "تقارير المنتجات", performanceReports: "تقارير الأداء", soOverviewReport: "نظرة عامة على أمر البيع", soOverviewDesc: "شجرة العائلة وملخص المراحل لأوامر البيع", itemHubReport: "حالة أوامر الشغل والبنود", itemHubDesc: "حالة أمر الشغل وحالة العملية والمتوقف بعد Minimum والنواقص وتفصيل البند", machinePerfReport: "أداء الماكينات", machinePerfDesc: "OEE وTEEP لكل ماكينة", lossesReport: "الفاقد", lossesDesc: "تقارير التوقفات وعدم المطابقة NCR", itemsCurrentStatus: "الموقف الحالي للبنود", itemsCurrentStatusDesc: "ارفع ملف Excel بقائمة البنود لعرض الموقف الحالي لكل بند (من الملف)", itemsStatusDesc: "الحالة المفصلة لبنود أمر شغل محدد", backupRestore: "إدارة النسخ الاحتياطي ",
         createBackup: "إنشاء نسخة احتياطية ", saveAllData: "حفظ جميع بيانات النظام في ملف JSON ",
         restoreBackup: "استعادة النسخة الاحتياطية ", restoreData: "استعادة البيانات من ملف نسخ احتياطي ",
         downtimeRecording: "تسجيل التوقفات ", downtimeType: "نوع العطل ",
@@ -1672,8 +1672,11 @@ function renderDashboardMonthlyReport() {
     const body = document.getElementById('dashboardMonthlyReportBody');
     if (!head || !body) return;
     const now = new Date();
-    const year = now.getFullYear();
-    const month = now.getMonth() + 1;
+    // في أول يوم من الشهر لا توجد أيام منتهية بعد، لذلك يُعرض تقرير الشهر السابق كاملاً
+    // (اليوم صفر من الشهر الحالي = آخر يوم في الشهر السابق، ويعالج الانتقال من يناير إلى ديسمبر تلقائياً)
+    const refDate = (now.getDate() === 1) ? new Date(now.getFullYear(), now.getMonth(), 0) : now;
+    const year = refDate.getFullYear();
+    const month = refDate.getMonth() + 1;
     const reportData = computeMonthlyReportData(year, month);
     const monthLabel = new Date(year, month - 1).toLocaleString(currentLanguage, { month: 'long', year: 'numeric' });
     const monthSpan = document.getElementById('dashboardMonthlyReportMonth');
@@ -4275,7 +4278,7 @@ const REPORT_TYPE_GROUPS = {
     monthlyProduction: 'progress', dailyProduction: 'progress',
     salesOrderTree: 'products', projectStageSummary: 'products', minimumStoppage: 'products',
     itemsStatus: 'products', operationStatus: 'products', detailedItem: 'products', itemsLookup: 'products',
-    shortage: 'performance', downtime: 'performance', ncrReport: 'performance', oeeReport: 'performance', teepReport: 'performance'
+    shortage: 'products', downtime: 'performance', ncrReport: 'performance', oeeReport: 'performance', teepReport: 'performance'
 };
 let activeReportGroup = null;
 
@@ -4313,7 +4316,7 @@ function showReportGroup(group, forceOpen) {
 }
 
 // ====== Reports Generation ======
-function selectReportType(type) {
+function selectReportTypeCore(type) {
     const user = getCurrentUser();
     if (!user || !hasPermission('canViewReports')) { showToast('غير مسموح لك بعرض التقارير', 'error'); return; }
     if (type === 'ncrReport' && user.role !== ROLES.QC && user.role !== ROLES.PRODUCTION && user.role !== ROLES.ADMINISTRATOR) {
@@ -4372,7 +4375,7 @@ function selectReportType(type) {
             </div>`;
             break;
         case 'itemsStatus':
-            html = `<div class="card p-4"><h3 class="text-lg font-bold mb-4">${translations[currentLanguage].itemsStatusReport || 'Items Status Report'}</h3><p class="text-sm text-gray-500 mb-3">${translations[currentLanguage].detailedStatus || 'Get detailed status of items'}</p><div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4"><div class="input-group"><label class="input-label">${translations[currentLanguage].selectWorkOrder || 'Select Work Order'}</label><select id="reportWorkOrder" class="input-field"></select></div><div class="input-group"><label class="input-label">Search Work Order Number</label><input type="text" id="reportWorkOrderSearch" class="input-field" placeholder="Type work order name or project..." oninput="filterWorkOrderSelect()"></div></div><button onclick="generateItemsStatusReport()" class="btn btn-primary mt-4">${translations[currentLanguage].generateItemsStatus || 'Generate Items Status Report'}</button></div>`;
+            html = `<div class="card p-4"><h3 class="text-lg font-bold mb-4">${translations[currentLanguage].itemsStatusReport || 'Work Order Status'}</h3><p class="text-sm text-gray-500 mb-3">${translations[currentLanguage].detailedStatus || 'Get detailed status of items'}</p><div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4"><div class="input-group"><label class="input-label">${translations[currentLanguage].selectWorkOrder || 'Select Work Order'}</label><select id="reportWorkOrder" class="input-field"></select></div><div class="input-group"><label class="input-label">Search Work Order Number</label><input type="text" id="reportWorkOrderSearch" class="input-field" placeholder="Type work order name or project..." oninput="filterWorkOrderSelect()"></div></div><button onclick="generateItemsStatusReport()" class="btn btn-primary mt-4">${translations[currentLanguage].generateItemsStatus || 'Generate Work Order Status'}</button></div>`;
             break;
         case 'itemsLookup':
             html = `<div class="card p-4"><h3 class="text-lg font-bold mb-2"><i class="fa-solid fa-magnifying-glass-chart mr-2 text-sky-600"></i> ${ilT('الموقف الحالي للبنود', 'Items Current Status')}</h3><p class="text-sm text-gray-500 mb-4">${ilT('حمّل النموذج، عبّئ أسماء البنود فيه، ثم ارفعه ليعرض البرنامج موقف كل بند. البحث يعمل مع البادئة (prefix) أو بدونها.', 'Download the template, fill in the item names, then upload it. Search works with or without the prefix.')}</p><button type="button" onclick="downloadItemsLookupTemplate()" class="btn btn-outline mb-4"><i class="fa-solid fa-download"></i> ${ilT('تنزيل النموذج', 'Download Template')}</button><div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4"><div class="input-group"><label class="input-label">${ilT('أمر الشغل', 'Work Order')}</label><select id="itemsLookupWorkOrder" class="input-field"></select></div><div class="input-group"><label class="input-label">${ilT('بحث في أوامر الشغل', 'Search Work Orders')}</label><input type="text" id="itemsLookupWorkOrderSearch" class="input-field" placeholder="${ilT('اكتب اسم أمر الشغل أو المشروع...', 'Type work order or project...')}" oninput="ilFilterWorkOrders()"></div></div><div class="input-group mb-4"><label class="input-label">${ilT('ملف النموذج المعبّأ (Excel)', 'Filled Template (Excel)')}</label><div class="backup-card p-4 rounded-lg text-center cursor-pointer" onclick="document.getElementById('itemsLookupFile').click()"><i class="fa-solid fa-cloud-arrow-up text-3xl text-sky-400 mb-2"></i><p class="text-sm font-medium text-gray-700">${ilT('اضغط لرفع ملف .xlsx / .xls', 'Click to upload .xlsx / .xls')}</p><input type="file" id="itemsLookupFile" accept=".xlsx,.xls" class="hidden" onchange="handleItemsLookupFileSelect(event)"></div><div id="itemsLookupFileName" class="text-sm text-green-600 mt-2 hidden"></div></div><button onclick="generateItemsLookupReport()" class="btn btn-primary mt-2"><i class="fa-solid fa-magnifying-glass"></i> ${ilT('بحث وعرض الموقف', 'Search & Show Position')}</button></div>`;
@@ -4450,6 +4453,63 @@ function selectReportType(type) {
     if (type === 'minimumStoppage') { fillSalesOrderSelect('minStopSO'); generateMinimumStoppageReport(); }
     if (type === 'shortage') populateShortageWorkOrders();
     if (type === 'downtime') { document.getElementById('downtimeReportFromDate').value = getLocalDateStr(); document.getElementById('downtimeReportToDate').value = getLocalDateStr(); }
+    return true;
+}
+
+// ====== دمج بطاقات مجموعة Products: بطاقة واحدة بأكثر من «عرض» (View) ======
+// كل عرض هو نفس التقرير الأصلي بدون أي تغيير في منطقه أو تصديره
+const REPORT_VIEW_HUBS = {
+    salesOrderOverview: { views: [
+        ['salesOrderTree', 'Family Tree', 'شجرة العائلة', 'fa-sitemap'],
+        ['projectStageSummary', 'Stage Summary', 'ملخص المراحل', 'fa-layer-group']
+    ] },
+    itemStatusHub: { views: [
+        ['itemsStatus', 'Work Order Status', 'حالة أمر الشغل', 'fa-clipboard-list'],
+        ['operationStatus', 'Operation Status', 'حالة العملية', 'fa-gears'],
+        ['minimumStoppage', 'WIP After Minimum', 'قيد التشغيل بعد Minimum', 'fa-circle-stop'],
+        ['shortage', 'Shortage', 'النواقص', 'fa-triangle-exclamation'],
+        ['detailedItem', 'Detailed Item', 'تفصيل بند', 'fa-magnifying-glass']
+    ] },
+    machinePerformance: { views: [
+        ['oeeReport', 'OEE', 'OEE', 'fa-gauge-high'],
+        ['teepReport', 'TEEP', 'TEEP', 'fa-chart-line']
+    ] },
+    losses: { views: [
+        ['downtime', 'Downtime', 'التوقفات', 'fa-clock'],
+        ['ncrReport', 'NCR', 'عدم المطابقة NCR', 'fa-triangle-exclamation']
+    ] }
+};
+const reportHubLastView = {};
+function getReportHubOfView(type) {
+    for (const hub in REPORT_VIEW_HUBS) { if (REPORT_VIEW_HUBS[hub].views.some(v => v[0] === type)) return hub; }
+    return null;
+}
+function selectReportType(type) {
+    let hub = null, view = type;
+    if (REPORT_VIEW_HUBS[type]) { hub = type; view = reportHubLastView[hub] || (REPORT_VIEW_HUBS[hub].views.find(v => canOpenReportType(v[0])) || REPORT_VIEW_HUBS[hub].views[0])[0]; }
+    else hub = getReportHubOfView(type);
+    const ok = selectReportTypeCore(view);
+    if (!ok || !hub) return;
+    reportHubLastView[hub] = view;
+    const container = document.getElementById('reportFormsContainer');
+    if (!container) return;
+    const ar = currentLanguage === 'ar';
+    const bar = '<div class="report-view-bar flex flex-wrap gap-2 mb-3">' + REPORT_VIEW_HUBS[hub].views.filter(v => canOpenReportType(v[0])).map(v =>
+        `<button type="button" class="btn btn-sm ${v[0] === view ? 'btn-primary' : 'btn-outline'}" onclick="selectReportType('${v[0]}')"><i class="fa-solid ${v[3]} mr-1"></i> ${ar ? v[2] : v[1]}</button>`
+    ).join('') + '</div>';
+    container.insertAdjacentHTML('afterbegin', bar);
+}
+
+// فتح التقرير المفصل للبند بالضغط على صف البند في تقرير Work Order Status
+function openDetailedItemFromRow(woId, itemIdx) {
+    selectReportType('detailedItem');
+    const sel = document.getElementById('detailReportWorkOrder');
+    if (!sel) return;
+    sel.value = String(woId);
+    populateItemsForReport();
+    const itSel = document.getElementById('detailReportItem');
+    if (itSel) itSel.value = String(itemIdx);
+    generateDetailedItemReport();
 }
 
 function populateMachinesDropdown(phase) {
@@ -4510,15 +4570,30 @@ async function generateItemsStatusReport() {
             if (!existing || rec.date > existing) completionMap.set(key, rec.date);
         }
         let titleSuffix = (!woValue || woValue === 'all') ? 'All Work Orders' : selectedWOs[0].workOrderName;
-        document.getElementById('reportTitle').textContent = `Items Status Report - ${titleSuffix}`;
+        document.getElementById('reportTitle').textContent = `Work Order Status - ${titleSuffix}`;
         const header = document.getElementById('reportTableHeader');
         const body = document.getElementById('reportTableBody');
-        header.innerHTML = `<tr><th>#</th><th>Item Name</th><th>Section</th><th>Steel Grade</th><th>Project Name</th><th>Sales Order #</th><th>Quantity</th><th>Completed</th><th>Remaining</th><th>Status</th><th>Operations</th><th>Completion Dates</th></tr>`;
+        header.innerHTML = `<tr><th>#</th><th>Item Name</th><th>Section</th><th>Steel Grade</th><th>Length</th><th>Project Name</th><th>Sales Order #</th><th>Quantity</th><th>Completed</th><th>Remaining</th><th>Status</th><th>Operations</th><th>Completion Dates</th></tr>`;
         const rows = [];
         let globalIndex = 0;
+        // ملخص Minimum / Finish (بالعدد والوزن والنسبة المئوية)
+        const wosSum = { minimum: { qty: 0, done: 0, wt: 0, doneWt: 0 }, finish: { qty: 0, done: 0, wt: 0, doneWt: 0 } };
         for (const wo of selectedWOs) {
-            wo.items.forEach((item) => {
+            wo.items.forEach((item, itemIdx) => {
                 let opsHtml = '', datesHtml = '';
+                try {
+                    const itQty = parseFloat(item.quantity) || 0;
+                    const itWt = parseFloat(item.totalWeight) || ((parseFloat(item.weightPerPiece) || 0) * itQty) || 0;
+                    const wtPer = itQty > 0 ? itWt / itQty : 0;
+                    ['minimum', 'finish'].forEach(phase => {
+                        const phOps = (item.operations || []).filter(o => getOperationPhase(o.name) === phase);
+                        if (!phOps.length) return;
+                        let done = Math.min(...phOps.map(o => { const c = item.completedOperations && item.completedOperations[o.name]; return c ? (parseFloat(c.completedQuantity) || 0) : 0; }));
+                        done = Math.max(0, Math.min(done, itQty));
+                        const sp = wosSum[phase];
+                        sp.qty += itQty; sp.done += done; sp.wt += wtPer * itQty; sp.doneWt += wtPer * done;
+                    });
+                } catch (e) { console.warn('WOS summary item skipped', e); }
                 item.operations.forEach(op => {
                     const comp = item.completedOperations[op.name];
                     const compQty = comp ? comp.completedQuantity : 0;
@@ -4534,13 +4609,26 @@ async function generateItemsStatusReport() {
                 });
                 const statusClass = item.status === 'Completed' ? 'status-completed' : (item.status === 'In Progress' ? 'status-in-progress' : 'status-pending');
                 globalIndex++;
-                rows.push(`<tr><td class="text-center">${globalIndex}</td><td class="font-bold">${item.itemName}</td><td>${item.section}</td><td class="text-center">${item.steelGrade || '-'}</td><td class="text-center">${wo.projectName}</td><td class="text-center">${wo.salesOrderNumber}</td><td class="text-center">${item.quantity}</td><td class="text-center">${item.completedQuantity || 0}</td><td class="text-center">${item.quantity - (item.completedQuantity || 0)}</td><td class="text-center"><span class="status-indicator ${statusClass}">${item.status}</span></td><td class="text-center">${opsHtml}</td><td class="text-center">${datesHtml}</td></tr>`);
+                rows.push(`<tr class="cursor-pointer hover:bg-blue-50" title="Click for item details" onclick="openDetailedItemFromRow(${wo.id}, ${itemIdx})"><td class="text-center">${globalIndex}</td><td class="font-bold">${item.itemName}</td><td>${item.section}</td><td class="text-center">${item.steelGrade || '-'}</td><td class="text-center">${item.length || '-'}</td><td class="text-center">${wo.projectName}</td><td class="text-center">${wo.salesOrderNumber}</td><td class="text-center">${item.quantity}</td><td class="text-center">${item.completedQuantity || 0}</td><td class="text-center">${item.quantity - (item.completedQuantity || 0)}</td><td class="text-center"><span class="status-indicator ${statusClass}">${item.status}</span></td><td class="text-center">${opsHtml}</td><td class="text-center">${datesHtml}</td></tr>`);
             });
         }
-        body.innerHTML = rows.join('');
+        // بناء جدول الملخص (يظهر في أعلى التقرير)
+        const wosFmtN = (n) => (Number(n) || 0).toLocaleString('en-US', { maximumFractionDigits: 0 });
+        const wosFmtW = (n) => (Number(n) || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        const wosPct = (a, b) => b > 0 ? (a / b) * 100 : 0;
+        const wosSummaryData = [['Minimum', wosSum.minimum], ['Finish', wosSum.finish]].map(([label, v]) => ({
+            phase: label, qty: v.qty, done: v.done, rem: v.qty - v.done,
+            wt: v.wt, doneWt: v.doneWt, remWt: v.wt - v.doneWt,
+            donePct: wosPct(v.doneWt, v.wt), remPct: v.wt > 0 ? 100 - wosPct(v.doneWt, v.wt) : 0
+        }));
+        window.__wosSummary = { title: `Work Order Status - ${titleSuffix}`, data: wosSummaryData };
+        const wosTh = 'style="background:#e8eaf6;color:#1a237e;padding:6px 8px;border:1px solid #c5cae9;text-align:center;font-weight:700;"';
+        const wosTd = 'style="padding:6px 8px;border:1px solid #c5cae9;text-align:center;"';
+        const wosSummaryHtml = `<tr class="wos-summary-row"><td colspan="13" style="padding:8px;background:#f8f9ff;"><div style="font-weight:700;margin-bottom:6px;color:#1a237e;">Summary - Minimum &amp; Finish (by Weight)</div><div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:13px;"><thead><tr><th ${wosTh}>Phase</th><th ${wosTh}>Total Qty</th><th ${wosTh}>Completed Qty</th><th ${wosTh}>Remaining Qty</th><th ${wosTh}>Total Weight (kg)</th><th ${wosTh}>Completed Weight (kg)</th><th ${wosTh}>Remaining Weight (kg)</th><th ${wosTh}>Completed %</th><th ${wosTh}>Remaining %</th></tr></thead><tbody>${wosSummaryData.map(r => `<tr><td ${wosTd}><b>${r.phase}</b></td><td ${wosTd}>${wosFmtN(r.qty)}</td><td ${wosTd}>${wosFmtN(r.done)}</td><td ${wosTd}>${wosFmtN(r.rem)}</td><td ${wosTd}>${wosFmtW(r.wt)}</td><td ${wosTd} class="text-green-700"><b>${wosFmtW(r.doneWt)}</b></td><td ${wosTd} class="text-red-700"><b>${wosFmtW(r.remWt)}</b></td><td ${wosTd}><b>${r.donePct.toFixed(1)}%</b></td><td ${wosTd}><b>${r.remPct.toFixed(1)}%</b></td></tr>`).join('')}</tbody></table></div><div style="font-size:11px;color:#6b7280;margin-top:4px;">Items without a Minimum / Finish operation are excluded from the corresponding line.</div></td></tr>`;
+        body.innerHTML = wosSummaryHtml + rows.join('');
         document.getElementById('reportResults').classList.remove('hidden');
         document.getElementById('reportResults').scrollIntoView({ behavior: 'smooth' });
-        showToast('Items status report generated', 'success');
+        showToast('Work Order Status report generated', 'success');
     } catch (err) { console.error(err); showToast('Error generating report', 'error'); }
     finally { hideLoading(); }
 }
@@ -5301,24 +5389,62 @@ function exportReportToExcel() {
         const t = (h || '').toLowerCase();
         return t.includes('weight') || t.includes('kg') || t.includes('\u0648\u0632\u0646') || t.includes('\u0643\u062c\u0645');
     };
+    // تقارير يتم فيها تصدير أعمدة العدد والوزن كأرقام قابلة للجمع
+    const isNumericReport = /^(Operation Status Report|Work Order Status)/.test(title);
+    const numericCountHeaders = ['required', 'completed', 'remaining', 'quantity'];
     const weightCols = headers.map(isWeightHeader);
+    const countCols = headers.map(h => isNumericReport && numericCountHeaders.includes((h || '').trim().toLowerCase()));
     const toNumber = (text) => {
         const cleaned = String(text).replace(/[^\d.,-]/g, '').replace(/,/g, '');
         if (cleaned === '' || cleaned === '-' || cleaned === '.') return null;
         const n = parseFloat(cleaned);
         return isNaN(n) ? null : n;
     };
-    const rows = Array.from(document.querySelectorAll('#reportTableBody tr')).map(tr =>
-        Array.from(tr.querySelectorAll('td')).map((td, c) => {
+    const summaryEl = document.querySelector('#reportTableBody tr.wos-summary-row');
+    const rows = Array.from(document.querySelectorAll('#reportTableBody tr')).filter(tr => !tr.classList.contains('wos-summary-row')).map(tr => {
+        const cells = [];
+        Array.from(tr.querySelectorAll('td')).forEach(td => {
+            const span = isNumericReport ? (parseInt(td.getAttribute('colspan')) || 1) : 1;
+            const c = cells.length;
             const text = td.textContent;
-            if (weightCols[c]) { const n = toNumber(text); if (n !== null) return n; }
-            return text;
-        })
-    );
+            let val = text;
+            if (weightCols[c] || countCols[c]) { const n = toNumber(text); if (n !== null) val = n; }
+            cells.push(val);
+            for (let k = 1; k < span; k++) cells.push('');
+        });
+        return cells;
+    });
     const out = [[title], [], ['@2026 Created by Walid Ahmed Yosuf'], ['Report Generated:', new Date().toLocaleString()], []];
+    // ملخص Minimum / Finish (تقرير Work Order Status)
+    let wosSummaryStart = -1;
+    if (summaryEl && window.__wosSummary && Array.isArray(window.__wosSummary.data)) {
+        out.push(['Summary - Minimum & Finish (by Weight)']);
+        out.push(['Phase', 'Total Qty', 'Completed Qty', 'Remaining Qty', 'Total Weight (kg)', 'Completed Weight (kg)', 'Remaining Weight (kg)', 'Completed %', 'Remaining %']);
+        wosSummaryStart = out.length;
+        window.__wosSummary.data.forEach(r => out.push([r.phase, r.qty, r.done, r.rem, r.wt, r.doneWt, r.remWt, r.donePct / 100, r.remPct / 100]));
+        out.push([]);
+    }
+    const headerRowIdx = out.length;
     out.push(headers);
     rows.forEach(r => out.push(r));
     const ws = XLSX.utils.aoa_to_sheet(out);
+    if (wosSummaryStart >= 0) {
+        for (let r = wosSummaryStart; r < wosSummaryStart + window.__wosSummary.data.length; r++) {
+            for (let c = 1; c <= 8; c++) {
+                const ref = XLSX.utils.encode_cell({ r, c });
+                if (!ws[ref]) continue;
+                ws[ref].z = c <= 3 ? '#,##0' : (c <= 6 ? '#,##0.00' : '0.0%');
+            }
+        }
+    }
+    if (isNumericReport) {
+        for (let r = headerRowIdx + 1; r < out.length; r++) {
+            for (let c = 0; c < headers.length; c++) {
+                const ref = XLSX.utils.encode_cell({ r, c });
+                if (ws[ref] && ws[ref].t === 'n') ws[ref].z = weightCols[c] ? '#,##0.00' : '#,##0';
+            }
+        }
+    }
     const wb = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(wb, ws, 'Report');
     XLSX.writeFile(wb, `Report_${title.replace(/[^\w\s]/gi, '').replace(/\s+/g, '-').replace(/--+/g, '-').replace(/^-+|-+$/g, '')}_${new Date().toISOString().split('T')[0]}.xlsx`);
@@ -5330,8 +5456,9 @@ function exportReportToPdf() {
     const titleEl = document.getElementById('reportTitle');
     const title = titleEl ? titleEl.textContent : 'Report';
     const headers = Array.from(document.querySelectorAll('#reportTableHeader th')).map(th => th.textContent.trim());
-    const rows = Array.from(document.querySelectorAll('#reportTableBody tr')).map(tr => Array.from(tr.querySelectorAll('td')).map(td => td.textContent.trim()));
-    if (headers.length === 0 || rows.length === 0) { showToast('No report to export', 'warning'); return; }
+    const rows = Array.from(document.querySelectorAll('#reportTableBody tr')).filter(tr => !tr.classList.contains('wos-summary-row')).map(tr => Array.from(tr.querySelectorAll('td')).map(td => td.textContent.trim()));
+    const hasWosSummary = !!document.querySelector('#reportTableBody tr.wos-summary-row') && window.__wosSummary && Array.isArray(window.__wosSummary.data);
+    if (headers.length === 0 || (rows.length === 0 && !hasWosSummary)) { showToast('No report to export', 'warning'); return; }
     const jsPDFCtor = (window.jspdf && window.jspdf.jsPDF) ? window.jspdf.jsPDF : (window.jsPDF || null);
     if (!jsPDFCtor) { showToast('PDF library not loaded', 'warning'); printReport(); return; }
     try {
@@ -5346,8 +5473,21 @@ function exportReportToPdf() {
         doc.text('@2026 Created by Walid Ahmed Yosuf   |   Generated: ' + new Date().toLocaleString(), pageWidth / 2, 62, { align: 'center' });
         const autoTableFn = (typeof doc.autoTable === 'function') ? doc.autoTable.bind(doc) : ((window.jspdf && typeof window.jspdf.autoTable === 'function') ? (opts) => window.jspdf.autoTable(doc, opts) : null);
         if (!autoTableFn) { showToast('PDF table plugin not loaded', 'warning'); printReport(); return; }
+        let mainStartY = 75;
+        if (hasWosSummary) {
+            const f2 = (n) => (Number(n) || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const f0 = (n) => (Number(n) || 0).toLocaleString('en-US', { maximumFractionDigits: 0 });
+            autoTableFn({
+                head: [['Phase', 'Total Qty', 'Completed Qty', 'Remaining Qty', 'Total Weight (kg)', 'Completed Weight (kg)', 'Remaining Weight (kg)', 'Completed %', 'Remaining %']],
+                body: window.__wosSummary.data.map(r => [r.phase, f0(r.qty), f0(r.done), f0(r.rem), f2(r.wt), f2(r.doneWt), f2(r.remWt), r.donePct.toFixed(1) + '%', r.remPct.toFixed(1) + '%']),
+                startY: 75, margin: { left: 20, right: 20 },
+                styles: { fontSize: 8, cellPadding: 4, halign: 'center', valign: 'middle' },
+                headStyles: { fillColor: [92, 107, 192], textColor: 255, fontStyle: 'bold', halign: 'center' }
+            });
+            mainStartY = ((doc.lastAutoTable && doc.lastAutoTable.finalY) || 75) + 14;
+        }
         autoTableFn({
-            head: [headers], body: rows, startY: 75,
+            head: [headers], body: rows, startY: mainStartY,
             margin: { left: 20, right: 20 },
             styles: { fontSize: 8, cellPadding: 4, overflow: 'linebreak', halign: 'center', valign: 'middle' },
             headStyles: { fillColor: [26, 35, 126], textColor: 255, fontStyle: 'bold', halign: 'center' },
@@ -5373,12 +5513,18 @@ function exportReportToPdf() {
 function printReport() {
     const title = document.getElementById('reportTitle').textContent;
     const headers = Array.from(document.querySelectorAll('#reportTableHeader th')).map(th => th.textContent);
-    const rows = Array.from(document.querySelectorAll('#reportTableBody tr')).map(tr => Array.from(tr.querySelectorAll('td')).map(td => td.textContent));
+    const rows = Array.from(document.querySelectorAll('#reportTableBody tr')).filter(tr => !tr.classList.contains('wos-summary-row')).map(tr => Array.from(tr.querySelectorAll('td')).map(td => td.textContent));
+    let wosPrintSummary = '';
+    if (document.querySelector('#reportTableBody tr.wos-summary-row') && window.__wosSummary && Array.isArray(window.__wosSummary.data)) {
+        const f2 = (n) => (Number(n) || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        const f0 = (n) => (Number(n) || 0).toLocaleString('en-US', { maximumFractionDigits: 0 });
+        wosPrintSummary = `<h3>Summary - Minimum &amp; Finish (by Weight)</h3><table><thead><tr><th>Phase</th><th>Total Qty</th><th>Completed Qty</th><th>Remaining Qty</th><th>Total Weight (kg)</th><th>Completed Weight (kg)</th><th>Remaining Weight (kg)</th><th>Completed %</th><th>Remaining %</th></tr></thead><tbody>${window.__wosSummary.data.map(r => `<tr><td>${r.phase}</td><td>${f0(r.qty)}</td><td>${f0(r.done)}</td><td>${f0(r.rem)}</td><td>${f2(r.wt)}</td><td>${f2(r.doneWt)}</td><td>${f2(r.remWt)}</td><td>${r.donePct.toFixed(1)}%</td><td>${r.remPct.toFixed(1)}%</td></tr>`).join('')}</tbody></table>`;
+    }
     let woInfo = '', woId = null;
     if (document.getElementById('reportWorkOrder') && document.getElementById('reportWorkOrder').value) woId = parseInt(document.getElementById('reportWorkOrder').value);
     else if (document.getElementById('detailReportWorkOrder') && document.getElementById('detailReportWorkOrder').value) woId = parseInt(document.getElementById('detailReportWorkOrder').value);
     if (woId) { const wo = workOrdersDB.find(w => w.id === woId); if (wo) woInfo = `Project: ${wo.projectName} | Work Order: ${wo.workOrderName} | Sales Order: ${wo.salesOrderNumber}`; }
-    const html = `<!DOCTYPE html><html><head><title>${title}</title><style>body{font-family:Arial;margin:20px}.print-header{border-bottom:2px solid #1a237e;padding-bottom:10px;margin-bottom:20px;text-align:center}.print-title{color:#1a237e;font-size:18px;font-weight:bold}table{width:100%;border-collapse:collapse;margin-top:20px}th{background:#1a237e;color:white;padding:8px;border:1px solid #ddd}td{padding:6px;border:1px solid #ddd}.summary-row{background:#e8eaf6}.total-row{background:#fef3c7}</style></head><body><div class="print-header"><h1 class="print-title">Tower Manufacturing Management System</h1><h2>${title}</h2>${woInfo ? `<p>${woInfo}</p>` : ''}<p>@2026 Created by Walid Ahmed Yosuf</p><p>Generated: ${new Date().toLocaleString()}</p></div><table><thead><tr>${headers.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table><div class="print-footer"><p>Confidential - Tower Manufacturing Management System</p></div></body></html>`;
+    const html = `<!DOCTYPE html><html><head><title>${title}</title><style>body{font-family:Arial;margin:20px}.print-header{border-bottom:2px solid #1a237e;padding-bottom:10px;margin-bottom:20px;text-align:center}.print-title{color:#1a237e;font-size:18px;font-weight:bold}table{width:100%;border-collapse:collapse;margin-top:20px}th{background:#1a237e;color:white;padding:8px;border:1px solid #ddd}td{padding:6px;border:1px solid #ddd}.summary-row{background:#e8eaf6}.total-row{background:#fef3c7}</style></head><body><div class="print-header"><h1 class="print-title">Tower Manufacturing Management System</h1><h2>${title}</h2>${woInfo ? `<p>${woInfo}</p>` : ''}<p>@2026 Created by Walid Ahmed Yosuf</p><p>Generated: ${new Date().toLocaleString()}</p></div>${wosPrintSummary}<table><thead><tr>${headers.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table><div class="print-footer"><p>Confidential - Tower Manufacturing Management System</p></div></body></html>`;
     const win = window.open('', '_blank');
     win.document.write(html);
     win.document.close();
